@@ -1,6 +1,6 @@
 # FYSETC-VORON-2.4-R2-Pro
 
-![](VORON2.JPG)
+![](Voron2.4.webp)
 
 ## 1. Project
 

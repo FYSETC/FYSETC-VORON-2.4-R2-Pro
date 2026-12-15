@@ -1,8 +1,23 @@
-# FYSETC-VORON-2.4-R2-Pro
-
-![](Voron2.4.webp)
+# FYSETC-VORON-2.4-R2-Pro CNC
 
 ## 1. Project
+
+Github - [R2 Pro CNC](https://github.com/FYSETC/FYSETC-VORON-2.4-R2-Pro/tree/main/2.4%20R2%20CNC%20V2.0/2.4%20R2%20CNC%20V2.0)
+
+VORON 2 4 R2 V2 0 Machined parts plus screws kit
+
+Here is our video installation tutorial：
+https://www.youtube.com/watch?v=xVdmxemSPT4
+
+
+# FYSETC-VORON-2.4-R2-Pro
+
+![](https://resource-wangsu.helplook.net/docker_production/r1hy6v/article/80BNe2M6/6b17e4653b248.webp)
+
+
+## 1. Project
+
+Github - [R2 Pro](https://github.com/FYSETC/FYSETC-VORON-2.4-R2-Pro/tree/main)
 
 This is FYSETC's project database for VORON 2.4 R2 kit, which is convenient for you to find information. Thanks for VORON Team's great work, they always design fantastic printers.
 
@@ -16,3 +31,11 @@ The latest revision of the R2 Pro kit may contain the H7 Spider board, more info
 
 ## 3. Fysetc SB Combo V2
 The latest revision of the R2 Pro kit may contain the SB Combo V2 Toolhead board, more information on flashing this board can be found on it's official github repository here: https://github.com/FYSETC/SB_Combo_V2/tree/main and Wiki article here: https://wiki.fysetc.com/docs/SBComboV2
+
+## Kit includes:
+
+1. DSI5 capacitive touch display (with stronger interface functions and easier operation)
+2. Lightweight Stealthburner Head
+3. Aluminum alloy CNC VORON TAP
+4. CNC Hollow Gantry
+5. Sailfish High Flow V6 Hotend

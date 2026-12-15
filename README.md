@@ -34,8 +34,8 @@ The latest revision of the R2 Pro kit may contain the SB Combo V2 Toolhead board
 
 ## Kit includes:
 
-1. DSI5 capacitive touch display (with stronger interface functions and easier operation)
-2. Lightweight Stealthburner Head
+1. DSI5 capacitive touch display (with stronger interface functions and easier operation) - [STL Files](https://github.com/FYSETC/FYSETC-VORON-2.4-R2-Pro/tree/main/STLs/Skirts/HDMI5%20Display)
+2. Lightweight Stealthburner Head - [STL Files](https://github.com/FYSETC/FYSETC-VORON-2.4-R2-Pro/tree/main/STLs/Gantry/X_Axis/X_Carriage/Voron-Stealthburner)
 3. Aluminum alloy CNC VORON TAP
 4. CNC Hollow Gantry
-5. Sailfish High Flow V6 Hotend
+5. Sailfish High Flow V6 Hotend - [STL Files](https://github.com/FYSETC/FYSETC-VORON-2.4-R2-Pro/tree/main/STLs/Gantry/X_Axis/X_Carriage/Voron-Stealthburner/Stealthburner/Printheads/phaetus_dragon)

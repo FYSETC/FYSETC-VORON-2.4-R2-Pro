@@ -1,0 +1,1 @@
+As an alternative to the files included here for the Sailfish hotend, this mount from user Citywrecker is available - [TZ v2 Hotend for Voron Stealth Burner](https://www.printables.com/model/663765-tz-v2-hotend-for-voron-stealth-burner-bambu-style)

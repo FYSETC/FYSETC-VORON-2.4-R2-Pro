@@ -1,3 +1,5 @@
+Config for FYSETC-VORON-2.4-R2-Pro with SB_CAN toolhead board.
+
 1. Set Spider V3.0 to  "USB to CAN bus bridge",at the "make menuconfig" command;
 ![img](/Spider_V30_Can_Bridge.png)
 
